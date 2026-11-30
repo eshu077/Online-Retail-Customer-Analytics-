@@ -158,7 +158,7 @@ This project demonstrates practical experience in:
 
 ## 👨‍💻 Authors
 
-**Madhav Singh | Lalit Yadav | Kalavanthula Sekhar**
+**Eshu Sharma**
 
 ---
 
